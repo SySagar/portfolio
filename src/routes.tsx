@@ -7,8 +7,13 @@ import NotFound from "./components/standard/NotFound";
 import { Blogs } from "./app/Blogs";
 import SingleBlog from "./app/Blogs/components/SingleBlog";
 import Craft from "./app/Crafts/Craft";
+import { Fiesta } from "./app/Fiesta";
 
 const router = createBrowserRouter([
+    {
+        path: "/nsfw",
+        element: <Fiesta />
+    },
     { 
     element: <RootLayout />,
     children:[
